@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-212658-672E-EdgeReconstructionConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "af26ae564f03a96edb2ddd1579d82abfe3763cb80c2de973edb6fa24c592ccf6",
+      "source": {
+        "revision": "bfc1daa35daaf3c39409cf49822fbc65b69d7a8e",
+        "path": "README.md",
+        "sha256": "663914b308c0132cf309fd83dd090155431a13ce41184579f89e0564cff18371",
+        "authors": [
+          "Frank Harary"
+        ],
+        "locator": "Calle and Gould, arXiv:2402.14986v2 (3 July 2024), section 3, PDF p. 8, Definitions 3.1–3.3 and Conjecture 3.4 (Definition 3.1 starts at the foot of p. 7). Section 1, PDF p. 2 and reference Har64 give the historical attribution.",
+        "prior_credit": "Frank Harary posed the conjecture in 1964. Maxine E. Calle and Julian J. Gould supplied the precise scholarly restatement used here. The Formal Conjectures authors recorded the corresponding Lean conjecture for graphs on a common vertex type."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ and $H$ be finite simple graphs. For each edge $e\\in E(G)$, the graph $G-e$ has vertex set $V(G)$ and edge set $E(G)\\setminus\\{e\\}$. Define $H-f$ in the same way for each $f\\in E(H)$. The edge deck of a graph is the multiset of isomorphism classes of these edge-deleted graphs, with one entry per edge. Thus the decks of $G$ and $H$ are equal exactly when there is a bijection $\\sigma\\colon E(G)\\to E(H)$ such that $G-e\\cong H-\\sigma(e)$ for every $e\\in E(G)$.\n\nIf both graphs have at least four edges and their edge decks are equal, then $G\\cong H$.",
+          "title": "Edge Reconstruction Conjecture",
+          "value": "The formal statement specifies exactly what information the edge deck supplies. A bijection pairs each occurrence of an edge-deleted isomorphism class, and each paired isomorphism accounts for all vertices, including isolated ones. The required conclusion is an isomorphism of the original graphs."
+        },
+        "zh": {
+          "statement": "设 $G$ 和 $H$ 为有限简单图。对每条边 $e\\in E(G)$，图 $G-e$ 的顶点集为 $V(G)$，边集为 $E(G)\\setminus\\{e\\}$。对每条边 $f\\in E(H)$，同样定义 $H-f$。一张图的边牌组是所有这些删边图的同构类组成的多重集，每条边贡献一项。因此，$G$ 和 $H$ 的边牌组相等，当且仅当存在双射 $\\sigma\\colon E(G)\\to E(H)$，使得对每条边 $e\\in E(G)$ 都有 $G-e\\cong H-\\sigma(e)$。\n\n若两张图各有至少四条边，且它们的边牌组相等，则 $G\\cong H$。",
+          "title": "边重构猜想",
+          "value": "形式化命题明确了边牌组所提供的信息。边集之间的双射逐次匹配删边图的同构类，每对删边图的同构涵盖全部顶点，包括孤立顶点。猜想的结论是两张原图同构。"
+        }
+      }
+    }
+  }
 }
